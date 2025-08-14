@@ -1,0 +1,31 @@
+<html lang="en">
+
+chody
+
+<main>
+
+<section class="features">
+
+<div class="feature">
+
+<img src="media/services.jpg" width="500" height="300"> <img src="media/service2.jpg" width="500" height="300">
+
+<h3>Feedback</h3>
+
+<p></p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>&copy; 2024 GVTC ALL rights reserved.</p>
+
+</footer>
+
+</body>
+
+</html>
